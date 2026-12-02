@@ -21,6 +21,7 @@ export default async function Post(formData){
   const type = formData.type;
 
   const url = process.env.NEXT_PUBLIC_API_URL;
+
   console.log('url', url);
   console.log('ENV:', process.env.NEXT_PUBLIC_API_URL);
   console.log('formdata type', type);
