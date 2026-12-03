@@ -40,7 +40,7 @@ res.status(500).json({error:'fail to retrieve availability'});
 
 router.post('/availability', async (req, res) => {
   const data = req.body
-  console.log(data);
+  console.log('data',data);
   try{
     const required = [
       'start_time',
